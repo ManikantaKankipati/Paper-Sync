@@ -1,6 +1,19 @@
 {
   "papers": [
     {
+      "title": "1-af168d7e-f629-4ead-a6b0-4af376fcd72f",
+      "authors": "Unknown Author",
+      "year": "2026",
+      "abstract": "",
+      "tags": [],
+      "ext": "PDF",
+      "collectionId": "",
+      "content": "\n        <div class=\"paper-section\">\n          <h2>Abstract</h2>\n          <p>No abstract provided.</p>\n        </div>\n        <div class=\"paper-section\">\n          <h2>Content</h2>\n          <p>This is a simulated paper content for demonstration. In a real application, the backend would parse the uploaded PDF.</p>\n        </div>\n      ",
+      "id": "p1778570255895",
+      "filename": "1778570255891-1-af168d7e-f629-4ead-a6b0-4af376fcd72f.pdf",
+      "dateAdded": 1778570255895
+    },
+    {
       "title": "UC-97f23a37-ac61-4571-95ff-ac9bba9b98d8",
       "authors": "Unknown Author",
       "year": "2026",
